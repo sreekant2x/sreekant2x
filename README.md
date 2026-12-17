@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sreekant-saha-927060286/"><img src="assets/link-1.svg" width="32%" alt="LinkedIn in/sreekant-saha"></a>
-  <a href="https://instagram.com/its_sreekant"><img src="assets/link-2.svg" width="32%" alt="Instagram @its_sreekant"></a>
+  <a href="https://www.instagram.com/sreekant.3x/"><img src="assets/link-2.svg" width="32%" alt="Instagram @sreekant.3x"></a>
   <a href="https://sreekant2x.github.io/html-css-js-portfolio/"><img src="assets/link-3.svg" width="32%" alt="Portfolio sreekant2x.github.io"></a>
 </p>
 
