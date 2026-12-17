@@ -14,7 +14,7 @@
   "links": [
     {"kind": "linkedin", "label": "LinkedIn", "handle": "in/sreekant-saha", "url": "https://www.linkedin.com/in/sreekant-saha-927060286/"},
     {"kind": "instagram", "label": "Instagram", "handle": "@sreekant.3x", "url": "https://www.instagram.com/sreekant.3x/"},
-    {"kind": "website", "label": "Portfolio", "handle": "sreekant2x.github.io", "url": "https://sreekant2x.github.io/html-css-js-portfolio/"}
+    {"kind": "github", "label": "GitHub", "handle": "github.com/sreekant2x", "url": "https://github.com/sreekant2x"}
   ],
   "work_subtitle": "things I built",
   "projects": [
